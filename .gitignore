@@ -23,3 +23,4 @@ ml/artifacts/*
 
 # IDE files
 .vscode/
+!.env.example
