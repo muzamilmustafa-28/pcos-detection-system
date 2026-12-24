@@ -1,0 +1,25 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Raw and processed datasets
+ml/data/raw/*
+ml/data/processed/*
+
+# Model artifacts (we will version selected artifacts later)
+ml/artifacts/*
+
+# IDE files
+.vscode/

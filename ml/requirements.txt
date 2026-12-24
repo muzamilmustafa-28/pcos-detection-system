@@ -1,0 +1,18 @@
+
+# Data analysis
+pandas
+numpy
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Excel support
+openpyxl
+
+# Jupyter environment
+jupyter
+ipykernel
+
+# Machine learning (for upcoming experiments)
+scikit-learn
